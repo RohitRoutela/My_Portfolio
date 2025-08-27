@@ -1,4 +1,4 @@
-# 💼 Nikhil Singh Rautela - Developer Portfolio
+# 💼 Rohit Routela - Developer Portfolio
 
 This is my personal portfolio website built using HTML, CSS, and JavaScript. 
 ![Portfolio Screenshot](./images/ba.jpg) <!-- Optional: Replace with a screenshot of your site -->
@@ -77,8 +77,8 @@ You can download my latest resume directly from the website under the **"Downloa
 
 ## 📬 Contact
 
-📧 nikhilrautela32@gmail.com  
-🔗 [LinkedIn](https://www.linkedin.com/in/nikhil-singh-rautela-46487224a/)
+📧 rohitroutela9557@gmail.com  
+🔗 [LinkedIn](https://www.linkedin.com/in/rohit-routela-95b422247/)
 
 ---
 
